@@ -71,6 +71,13 @@ class _MyHomePageState extends State<MyHomePage> {
               ],
             ),
           ),
+          floatingActionButton: FloatingActionButton(
+            onPressed: () {
+              value.increment(); // memanggil method increment dari CounterModel
+            },
+            tooltip: 'Increment',
+            child: const Icon(Icons.add),
+          ),
         );
       }
     );
