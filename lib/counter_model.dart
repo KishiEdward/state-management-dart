@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart'; //harus import jika tidak, maka akan merah
 
 class CounterModel extends ChangeNotifier {
   int _angka = 0;
