@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:state_management/counter_model.dart';
-import 'home_page.dart';
+import 'package:state_management/model/counter_model.dart';
+import 'view/home_page.dart';
 import 'package:provider/provider.dart';
-import 'counter_model.dart';
+import 'model/counter_model.dart';
 
 void main() {
   runApp(
