@@ -71,12 +71,27 @@ class _MyHomePageState extends State<MyHomePage> {
               ],
             ),
           ),
-          floatingActionButton: FloatingActionButton(
-            onPressed: () {
-              value.increment(); // memanggil method increment dari CounterModel
-            },
-            tooltip: 'Increment',
-            child: const Icon(Icons.add),
+          floatingActionButton: Row(
+            mainAxisAlignment: MainAxisAlignment.end,
+            children: [
+              FloatingActionButton(
+                onPressed: () {
+                  value.increment(); // memanggil method increment dari CounterModel
+                },
+                tooltip: 'Increment',
+                child: const Icon(Icons.add),
+              ),
+
+              const SizedBox(width: 16), // Memberi jarak antara tombol
+
+              FloatingActionButton(
+                onPressed: () {
+                  value.decrement(); // memanggil method decrement dari CounterModel
+                },
+                tooltip: 'Decrement',
+                child: const Icon(Icons.remove),
+              ),
+            ],
           ),
         );
       }

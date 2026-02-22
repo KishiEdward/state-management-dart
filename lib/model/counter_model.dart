@@ -8,7 +8,9 @@ class CounterModel extends ChangeNotifier {
   void increment() {
     _angka++;
     notifyListeners(); // digunakan untuk memberitahu UI agar rebuild saat nilai bertambah
+  }
 
+  void decrement() {
     _angka--;
     notifyListeners(); // digunakan untuk memberitahu UI agar rebuild saat nilai berkurang
   }
